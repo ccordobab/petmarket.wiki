@@ -34,6 +34,18 @@
 # 3. Usability analysis
 what we have done is basically a place where pet owner can find different services their pets may need, and where careTakers can post the services they offer. we ensure ease of navigation with intuitive and clear pathways for users to find services and booking options, our page is very consistent thanks to uniformity in layout and labeling across different sections of the platform. With User-Friendly Profiles we Enable our users to easily manage their profiles, update information, and track bookings. And it doesn't stop there Clear Service Details are offered with comprehensive service descriptions, pricing, and availability being displayed on each service.
 
+## What is done:
+* user registration.
+* user authentication.
+* users can create the 'items' (services) they offer to appear in the main page, detailing name, price, description, the person creating it and a photo.
+* users can delete 'items (services) they provide.
+* users can go to dashboard that displays all the 'items' (services) they posted.
+* users can edit 'items' (services) they created.
+* users can search the service (item) they are looking for.
+* users can communicate within the app.
+
+
+
 # 4. Future work
 ## Functional:
 ### Payment Gateway Integration:
