@@ -31,7 +31,7 @@
 * Caching mechanisms for frequently accessed data.
 
 # 2. Poster
-https://github.com/ccordobab/petmarket/blob/trabajonp/petmarket_62624098.png?raw=true
+https://github.com/ccordobab/petmarket/blob/trabajonp/petmarket_62624098.png
 
 # 3. Usability analysis
 what we have done is basically a place where pet owner can find different services their pets may need, and where careTakers can post the services they offer. we ensure ease of navigation with intuitive and clear pathways for users to find services and booking options, our page is very consistent thanks to uniformity in layout and labeling across different sections of the platform. With User-Friendly Profiles we Enable our users to easily manage their profiles, update information, and track bookings. And it doesn't stop there Clear Service Details are offered with comprehensive service descriptions, pricing, and availability being displayed on each service.
